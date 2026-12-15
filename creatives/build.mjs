@@ -232,7 +232,7 @@ h1 .akzent{color:${CI.brand}}
    die Wortmarke ist dann unlesbar, die Bildmarke bleibt erkennbar. */
 function htmlProfil(nurMarke){
   const grafik = nurMarke
-    ? `<svg viewBox="52 186 168 188" width="620" height="694" xmlns="http://www.w3.org/2000/svg">
+    ? `<svg viewBox="40.97 179.31 204.53 204.53" width="620" height="620" xmlns="http://www.w3.org/2000/svg">
          <image href="${LOGO}" x="45" y="180" width="761.89" height="235.28"
                 preserveAspectRatio="xMinYMin meet" style="display:none"/>
          ${MARKE_PATHS}
@@ -247,7 +247,7 @@ body{background:${CI.ink};display:grid;place-items:center;position:relative;over
 .glow{position:absolute;inset:0;background:radial-gradient(circle at 50% 44%,rgba(200,161,42,.16) 0%,rgba(200,161,42,0) 64%)}
 /* Alles Wichtige liegt weit innerhalb des runden Zuschnitts */
 .logo{position:relative;width:${nurMarke?'auto':'660px'};display:grid;place-items:center}
-.logo svg{width:430px;height:auto;display:block;fill:#fff}
+.logo svg{width:580px;height:580px;display:block;fill:#fff}
 </style></head><body><div class="glow"></div>
 <div class="logo">${grafik}</div></body></html>`;
 }

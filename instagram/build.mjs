@@ -139,9 +139,12 @@ function profilbild(){
 html,body{width:1080px;height:1080px}
 body{background:${CI.ink};display:grid;place-items:center}
 .glow{position:absolute;inset:0;background:radial-gradient(circle at 50% 44%,rgba(200,161,42,.16) 0,rgba(200,161,42,0) 64%)}
-svg{width:470px;height:auto;fill:#fff;position:relative}
+/* viewBox ist die ausgemessene Bounding-Box der Bildmarke, quadratisch
+   aufgezogen und zentriert. Ein geschaetzter Ausschnitt hatte sie rechts
+   abgeschnitten – das aeussere <svg> beschneidet auf die viewBox. */
+svg{width:580px;height:580px;fill:#fff;position:relative;display:block}
 </style></head><body><div class="glow"></div>
-<svg viewBox="52 186 168 188" xmlns="http://www.w3.org/2000/svg">${MARKE}</svg></body></html>`;
+<svg viewBox="40.97 179.31 204.53 204.53" xmlns="http://www.w3.org/2000/svg">${MARKE}</svg></body></html>`;
 }
 
 /* ---------------------------------------------------------------------
